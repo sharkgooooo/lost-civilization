@@ -1,0 +1,4 @@
+interface:
+  display_name: "失落文明考古模拟器"
+  short_description: "自由发掘虚构遗址，破译古文字，以有限证据重建失落文明的历史"
+  default_prompt: "用 $lost-civilization 开启随机文明，真实模式，关闭幻想，L0，从首次踏勘开始。"
